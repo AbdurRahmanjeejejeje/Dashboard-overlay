@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="/src/output.css">
+</head>
+<body>
+
+    <a href="" id="btnlink" class="flex items-center gap-3 hover:bg-gray-100 p-3 rounded-xl transition">
+                    📝 Form
+                </a>
+
+         <!-- PopUp overlay  -->
+
+            <!-- Form Section  -->
+            <div id="overlay" class="hidden transition-all duration-300 fixed inset-0 bg-black/50  z-40">
+                <section class=" flex  h-screen items-center">
+                    <div class="max-w-1/2 space-y-3 mx-auto ">
+                        <h1 class="text-2xl font-medium ">Payment Information</h1>
+                        <form class="bg-white p-10 space-y-8 grid  md:grid-cols-1  rounded-md">
+
+                            <div>
+                                <P class="text-gray-700 mb-2">Name on card</P>
+                                <input type="text" class="border border-solid border-gray-500 w-full rounded-md p-2">
+                            </div>
+
+                            <div>
+                                <P class="text-gray-700 mb-2">Card Number</P>
+                                <input type="text" class="border border-solid border-gray-500 w-full rounded-md p-2">
+                            </div>
+
+                            <div class="grid grid-cols-1 lg:grid-cols-3   gap-5 items-center">
+                                <div class="space-y-2">
+                                    <P>Expiration Month</P>
+                                    <input type="text" placeholder="Month"
+                                        class="border border-s p-2 rounded-md olid border-gray-500 w-full ">
+                                </div>
+                                <div class="space-y-2">
+                                    <P>Expiration Year</P>
+                                    <input type="text" placeholder="Year"
+                                        class="border border-so p-2 rounded-md lid border-gray-500 w-full ">
+                                </div>
+                                <div class="space-y-2">
+                                    <P>CVC</P>
+                                    <input type="text"
+                                        class="border border-solid border-gray-500 p-2 rounded-md w-full  ">
+                                </div>
+                            </div>
+
+                            <div>
+                                <p class="font-bold text-right">950 USD</p>
+                            </div>
+
+                            <div>
+                                <button
+                                    class="w-full bg-blue-400 rounded-md text-sm md:text-md text-white px-10 md:px-20 py-5 ">Confirm
+                                    payment</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </section>
+
+            </div>
+
+            <script>
+                
+        const getmain = document.getElementById("overlay");
+        const linker = document.getElementById("btnlink");
+
+
+        btnlink.addEventListener("click", (e) => {
+            e.preventDefault();
+            getmain.classList.remove("hidden");
+        });
+
+
+
+        // function closeOverlay(){
+        //      get_main.classList.add("hidden");
+        // }
+
+            </script>
+    
+</body>
+</html>
